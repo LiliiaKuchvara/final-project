@@ -39,8 +39,7 @@ final-project/
 │   └── presentation.pdf
 ├── spreadsheets/
 └── notebooks/
-    ├── 01_eda_tests.ipynb
-    ├── 02_model.ipynb
+    ├── analysis.ipynb
     ├── predictions.csv
     └── requirements.txt
 ```
