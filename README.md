@@ -141,7 +141,7 @@ The model predicted that **89 out of 300 orders (29.67%)** may arrive later than
 
 ## Tableau Public
 
-Tableau Public dashboard: **[Add Tableau Public link here](https://public.tableau.com:9443/views/dashboard_17957846029140/DeliveryPerformance?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)]**
+Tableau Public dashboard: (https://public.tableau.com:9443/views/dashboard_17957846029140/DeliveryPerformance?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## Project Documentation
 
