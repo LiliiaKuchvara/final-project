@@ -26,16 +26,13 @@ final-project/
 ├── docs/
 │   ├── data_dictionary.md
 │   ├── ER-diagram.jpeg
-│   └── data_quality_issues.md
 ├── sql/
 │   ├── 01_load.sql
 │   ├── 02_quality_checks.sql
 │   └── 03_key_questions.sql
 ├── tableau/
 │   ├── dashboard.twbx
-│   └── screenshots/
 ├── presentation/
-│   ├── presentation.pptx
 │   └── presentation.pdf
 ├── spreadsheets/
 └── notebooks/
